@@ -1,0 +1,9 @@
+﻿  lab8.1.char.cpp
+C:\Users\Katya\source\repos\lab8.1.char\lab8.1.char\lab8.1.char.cpp(1,9): warning C4005: _CRT_SECURE_NO_WARNINGS: изменение макроопределения
+      C:\Users\Katya\source\repos\lab8.1.char\lab8.1.char\lab8.1.char.cpp(1,9):
+      "_CRT_SECURE_NO_WARNINGS" ранее объявлен в командной строке
+  
+C:\Users\Katya\source\repos\lab8.1.char\lab8.1.char\lab8.1.char.cpp(13,21): warning C4244: =: преобразование "__int64" в "int", возможна потеря данных
+C:\Users\Katya\source\repos\lab8.1.char\lab8.1.char\lab8.1.char.cpp(31,26): warning C4244: =: преобразование "__int64" в "int", возможна потеря данных
+C:\Users\Katya\source\repos\lab8.1.char\lab8.1.char\lab8.1.char.cpp(38,26): warning C4244: =: преобразование "__int64" в "int", возможна потеря данных
+  lab8.1.char.vcxproj -> C:\Users\Katya\source\repos\lab8.1.char\x64\Debug\lab8.1.char.exe
